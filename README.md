@@ -1,12 +1,12 @@
 <div align="center">
 
-# 👋 Hey, I'm Zaeem!
+# 👋 Hey, I'm Zaeem Hassan Tarar!
 
-### 🚀 Principal Software Engineer · CTO & Co-Founder
+### 🚀 Founder & CTO of OctoPins · Co-Founder & CTO of [Kazedo](https://kazedo.app)
 
 **💻 Software Engineering &nbsp; ✦ &nbsp; 🧠 AI & Agentic Systems &nbsp; ✦ &nbsp; 🤖 Robotics & IoT**
 
-✨ Turning ambitious ideas into software, intelligent systems and connected experiences.
+✨ I built OctoPins, the AI engine that powers Kazedo.
 
 <a href="https://www.linkedin.com/in/zaeem-hassan-tarar-15262b149/">💼 LinkedIn</a> &nbsp; • &nbsp;
 <a href="https://leetcode.com/u/zaeemtarrar3/">🧩 LeetCode</a> &nbsp; • &nbsp;
@@ -20,15 +20,38 @@
 
 ## ⚡ A little about me
 
-👨‍💻 I'm **Zaeem Hassan Tarar**, a hands-on engineer and technical leader with **12 years of experience** connecting software, intelligence and the physical world.
+👨‍💻 I'm **Zaeem Hassan Tarar**, **Founder & CTO of OctoPins** and **Co-Founder & CTO of Kazedo**. As a **Principal Software Engineer**, I bring **12 years of experience** across software engineering, agentic AI, mechatronics and robotics.
 
 🌍 I've built **web, mobile and desktop applications**, backend platforms and real-time systems for international teams across FinTech, e-commerce, business software and connected devices.
 
-🛠️ Currently **Principal Full-Stack & AI Engineer / Technical Lead at XLogyx** and **Co-Founder & CTO at Kazido**, where I lead eight engineers while staying hands-on with architecture and development.
+🛠️ I currently work as **Principal Full-Stack & AI Engineer / Technical Lead at XLogyx**. I lead a team of eight engineers and stay hands-on with architecture and development.
 
 🦾 My inspiration? **“I see a suit of armor around the world.”** Big ideas, practical engineering, and the curiosity to keep building.
 
 <br clear="both" />
+
+## 🌊 What I'm building
+
+### 🐙 OctoPins · Founder & CTO
+
+I built **OctoPins** so people can turn a task they know well into a reusable AI workflow. We call each workflow a **Tentacle**. It can read files, ask for missing details, run tools and check the work before delivering a result. Teams can connect a Tentacle to their own product through a **Pin**. That’s how OctoPins powers Kazedo.
+
+We’re planning a **free experimental launch around January 1, 2027**, with most features available at no charge. We don’t expect direct revenue during the trial. We’ll continue powering Kazedo while we decide when to launch commercially. I plan to register OctoPins in Canada or the United States in the coming weeks. Our planned domain is `octopins.ai`.
+
+### 📊 Kazedo · Co-Founder & CTO
+
+At [**Kazedo**](https://kazedo.app), we’re building tools for finance, accounting and banking teams around the world. For example, a finance team can upload its records, explain its assumptions in plain language and get a financial model with a short report showing what was checked and what still needs review.
+
+Kazedo is registered in **Ontario, Canada**. We’re targeting **January 1, 2027** for our pilot and **February 1, 2027** for our commercial launch.
+
+#### 🎯 Funding and revenue goals
+
+| Company | Initial fundraising target (USD) | Revenue target (USD) |
+| --- | ---: | ---: |
+| OctoPins | $10M–$50M | $100M–$150M annually after commercial launch |
+| Kazedo | $1M–$5M | $10M–$15M in the first commercial year |
+
+*These are planning targets. For OctoPins, we’re aiming for at least 10× each Kazedo target.*
 
 <img align="right" src="https://pngimg.com/uploads/robot/robot_PNG106.png" width="270" alt="Humanoid robot, transparent background" />
 
