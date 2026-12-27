@@ -40,7 +40,7 @@ Individuals run Tentacles directly. Organizations connect them to their own prod
 
 I designed the platform for **100+ integrations** across industries. Its catalog lets creators publish workflows, share them for free or set a fee per use.
 
-**Free pilot schedule** · January 2027 &nbsp; ✦ &nbsp; `octopins.ai`
+**Free tier** · January 2027 &nbsp; ✦ &nbsp; `octopins.ai`
 
 ### 📊 Kazedo · Co-Founder & CTO
 
@@ -48,14 +48,14 @@ I designed the platform for **100+ integrations** across industries. Its catalog
 
 A team uploads its records and explains its assumptions in plain language. Kazedo turns that material into a working model and a concise report that separates verified figures from assumptions a person needs to review. The catalog is designed to scale from **100 core financial solutions to 1,000**.
 
-**Launch schedule** · Pilot on January 1, 2027 &nbsp; ✦ &nbsp; Commercial release on February 1, 2027
+**Access schedule** · Limited access from January 1, 2027 &nbsp; ✦ &nbsp; Commercial access from February 1, 2027
 
 #### 🎯 Financial outlook (USD)
 
-| Company | Initial fundraising target | Revenue projection |
+| Company | Funding target | Revenue projection |
 | --- | ---: | ---: |
 | OctoPins | $10M–$50M | $100M–$150M annually at commercial scale |
-| Kazedo | $1M–$5M | $10M–$15M in the first commercial year |
+| Kazedo | $1M–$5M | $10M–$15M over 12 months from February 2027 |
 
 <img align="right" src="https://pngimg.com/uploads/robot/robot_PNG106.png" width="270" alt="Humanoid robot, transparent background" />
 
