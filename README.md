@@ -6,7 +6,9 @@
 
 **💻 Software Engineering &nbsp; ✦ &nbsp; 🧠 AI & Agentic Systems &nbsp; ✦ &nbsp; 🤖 Robotics & IoT**
 
-✨ I built OctoPins, the AI engine that powers Kazedo.
+✨ I built the OctoPins AI engine. **Kazedo is one organization using it today.**
+
+My goal is to power **thousands of organizations and individual users** across industries.
 
 <a href="https://www.linkedin.com/in/zaeem-hassan-tarar-15262b149/">💼 LinkedIn</a> &nbsp; • &nbsp;
 <a href="https://leetcode.com/u/zaeemtarrar3/">🧩 LeetCode</a> &nbsp; • &nbsp;
@@ -34,9 +36,9 @@
 
 ### 🐙 OctoPins · Founder & CTO
 
-I built **OctoPins** to turn expert knowledge into reusable AI workflows. We call each workflow a **Tentacle**. An individual can run one to create a report, and a company can connect the same workflow to its own software through a **Pin**. That’s how OctoPins powers Kazedo.
+I built **OctoPins** to turn expert knowledge into reusable AI workflows. We call each workflow a **Tentacle**. An individual can run one to create a report, and a company can connect the same workflow to its own software through a **Pin**. Kazedo uses these Pins to bring financial modeling and reporting into its own platform.
 
-**Our ambition is to support thousands of users and organizations across industries.** We’re working toward **100+ platform integrations** and a public catalog where creators can share or sell workflows for tasks ranging from document preparation to building software.
+We’re working toward **100+ platform integrations** and a public catalog where creators can share or sell workflows for tasks ranging from document preparation to building software.
 
 We’re planning a **free experimental launch around January 1, 2027**, with most features available at no charge. We don’t expect direct revenue during the trial. We’ll continue powering Kazedo while we decide when to launch commercially. I plan to register OctoPins in Canada or the United States in the coming weeks. Our planned domain is `octopins.ai`.
 
