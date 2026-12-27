@@ -34,24 +34,28 @@
 
 ### 🐙 OctoPins · Founder & CTO
 
-I built **OctoPins** so people can turn a task they know well into a reusable AI workflow. We call each workflow a **Tentacle**. It can read files, ask for missing details, run tools and check the work before delivering a result. Teams can connect a Tentacle to their own product through a **Pin**. That’s how OctoPins powers Kazedo.
+I built **OctoPins** to turn expert knowledge into reusable AI workflows. We call each workflow a **Tentacle**. An individual can run one to create a report, and a company can connect the same workflow to its own software through a **Pin**. That’s how OctoPins powers Kazedo.
+
+**Our ambition is to support thousands of users and organizations across industries.** We’re working toward **100+ platform integrations** and a public catalog where creators can share or sell workflows for tasks ranging from document preparation to building software.
 
 We’re planning a **free experimental launch around January 1, 2027**, with most features available at no charge. We don’t expect direct revenue during the trial. We’ll continue powering Kazedo while we decide when to launch commercially. I plan to register OctoPins in Canada or the United States in the coming weeks. Our planned domain is `octopins.ai`.
 
 ### 📊 Kazedo · Co-Founder & CTO
 
-At [**Kazedo**](https://kazedo.app), we’re building tools for finance, accounting and banking teams around the world. For example, a finance team can upload its records, explain its assumptions in plain language and get a financial model with a short report showing what was checked and what still needs review.
+At [**Kazedo**](https://kazedo.app), we’re building tools for finance, accounting and banking teams around the world. A finance team can upload records, explain its assumptions in plain language and get a financial model with a short report showing what was checked and what still needs review.
+
+**Our first target is a catalog of 100 financial solutions, growing to 1,000 over time.** We’re starting with financial modeling, sales forecasting and quota planning. The goal is to put work that often requires a custom engagement within reach of smaller teams.
 
 Kazedo is registered in **Ontario, Canada**. We’re targeting **January 1, 2027** for our pilot and **February 1, 2027** for our commercial launch.
 
-#### 🎯 Funding and revenue goals
+#### 🎯 The scale we’re targeting
 
 | Company | Initial fundraising target (USD) | Revenue target (USD) |
 | --- | ---: | ---: |
 | OctoPins | $10M–$50M | $100M–$150M annually after commercial launch |
 | Kazedo | $1M–$5M | $10M–$15M in the first commercial year |
 
-*These are planning targets. For OctoPins, we’re aiming for at least 10× each Kazedo target.*
+*These are fundraising and revenue goals. For OctoPins, we’re aiming for at least 10× each Kazedo target.*
 
 <img align="right" src="https://pngimg.com/uploads/robot/robot_PNG106.png" width="270" alt="Humanoid robot, transparent background" />
 
